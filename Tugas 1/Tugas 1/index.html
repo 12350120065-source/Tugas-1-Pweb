@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Form Pendaftaran & Survey</h1>
+
+        <form id="registrationForm">
+
+            <!-- TEXT -->
+            <label>Nama Lengkap:</label>
+            <input type="text" id="nama" required>
+
+            <!-- EMAIL -->
+            <label>Email:</label>
+            <input type="email" id="email" required>
+
+            <!-- PASSWORD -->
+            <label>Password:</label>
+            <input type="password" id="password" required>
+
+            <!-- NUMBER -->
+            <label>Umur:</label>
+            <input type="number" id="umur" min="17" max="100">
+
+            <!-- DATE -->
+            <label>Tanggal Lahir:</label>
+            <input type="date" id="tgl">
+
+            <!-- RADIO -->
+            <label>Jenis Kelamin:</label>
+            <div class="radio-group">
+                <input type="radio" name="jk" value="Laki-laki"> Laki-laki
+                <input type="radio" name="jk" value="Perempuan"> Perempuan
+            </div>
+
+            <!-- CHECKBOX -->
+            <label>Hobi:</label>
+            <div class="checkbox-group">
+                <input type="checkbox" name="hobi" value="Membaca"> Membaca
+                <input type="checkbox" name="hobi" value="Olahraga"> Olahraga
+                <input type="checkbox" name="hobi" value="Gaming"> Gaming
+            </div>
+
+            <!-- SELECT -->
+            <label>Jurusan:</label>
+            <select id="jurusan">
+                <option value="">--Pilih Jurusan--</option>
+                <option>Teknik Informatika</option>
+                <option>Sistem Informasi</option>
+                <option>Manajemen</option>
+            </select>
+
+            <!-- TEXTAREA -->
+            <label>Alamat:</label>
+            <textarea id="alamat"></textarea>
+
+            <!-- FILE -->
+            <label>Upload Foto:</label>
+            <input type="file" id="foto">
+
+            <!-- RANGE -->
+            <label>Tingkat Kepuasan:</label>
+            <input type="range" id="range" min="1" max="10">
+            <span id="rangeValue">5</span>
+
+            <br><br>
+
+            <!-- BUTTON -->
+            <button type="submit">Kirim</button>
+            <button type="reset">Reset</button>
+
+        </form>
+
+        <div id="output"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
